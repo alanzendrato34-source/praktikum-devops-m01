@@ -1,0 +1,8 @@
+.git/
+.venv/
+_pycache_/
+*.pyc
+.env
+*.log
+app.log
+Dockerfile*
